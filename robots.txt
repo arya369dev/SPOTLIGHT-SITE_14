@@ -1,0 +1,32 @@
+# Spotlight — robots.txt
+# Standard search engines
+User-agent: *
+Allow: /
+
+# Generative / answer engines and AI assistants (GEO/LLMO — explicitly allowed
+# so Spotlight can be cited and summarized accurately by AI tools)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.spotlightagency.com/sitemap.xml

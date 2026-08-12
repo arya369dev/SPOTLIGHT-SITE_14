@@ -1,0 +1,27 @@
+# Spotlight
+
+> Spotlight is a futuristic media and marketing agency that runs digital marketing, PR, creative production, and influencer campaigns through an AI-powered control room — every draft written by machines, every decision approved by people.
+
+Spotlight's operating principle: automate the pipes (drafting, formatting, monitoring, reporting), never the judgment calls (pitching, negotiation, client-facing decisions). Every AI-generated output is held for human approval before it publishes, spends, or sends.
+
+## Services
+
+- Digital Marketing: AI-generated content calendars, on-brand copy drafts (2–3 variants per post), and ad budget pacing recommendations — human-approved before anything ships.
+- PR & Communications: 24/7 trade press and social monitoring, daily sentiment digests, coverage spike/dip alerts, and journalist-beat matching — pitches are always human-written.
+- Creative Production: one creative asset auto-resized into nine platform-ready formats, AI-trimmed highlight cuts for Reels/Shorts, templated design with human polish.
+- Influencer Marketing: data-driven creator discovery, brief-to-approval deliverable tracking — negotiation always stays human.
+
+## Key facts
+
+- Operating model: AI-drafted, human-approved.
+- Integrates with: Meta, Google, Instagram, LinkedIn, X.
+- Monitoring: 24/7 coverage and sentiment tracking.
+- Contact: hello@spotlightagency.com
+
+## Pages
+
+- [Homepage](https://www.spotlightagency.com/): full overview of services, approach, and FAQ.
+- [Homepage#services](https://www.spotlightagency.com/#services): the four service lines in detail.
+- [Homepage#why](https://www.spotlightagency.com/#why): Spotlight's trust and approval-gate model.
+- [Homepage#faq](https://www.spotlightagency.com/#faq): answers to common questions about the AI/human split.
+- [Homepage#contact](https://www.spotlightagency.com/#contact): how to start a project.
